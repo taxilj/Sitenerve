@@ -26,7 +26,7 @@ const contactChannels = [
 const servicePlans = [
   // Website Development
   { category: "Website Development", name: "Static Website (3–5 Pages)", price: "₹2,500 – ₹8,000" },
-  { category: "Website Development", name: "Business Website", price: "₹8,000 – ₹15,000", popular: true },
+  { category: "Website Development", name: "7-Day Business Website", price: "₹25,000", popular: true },
   { category: "Website Development", name: "Portfolio / Personal Website", price: "₹4,000 – ₹10,000" },
   { category: "Website Development", name: "Custom Website", price: "₹15,000+" },
   

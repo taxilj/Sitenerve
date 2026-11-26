@@ -7,13 +7,13 @@ import { About } from "@/page/About";
 import { Showcase } from "@/page/Showcase";
 import { Ourwork } from "@/page/Ourwork";
 import { Clientsreviews } from "@/page/Clientsreviews";
-import { Modelprice } from "@/page/Modelprice";
 import { Connect } from '@/page/Connect';
 import { Footer } from '@/page/Footer';
 import LocomotiveScroll from 'locomotive-scroll';
 import { ActiveProjects } from '@/components/ActiveProjects';
 import { CompletedProjects } from '@/components/CompletedProjects';
 import { PosterShowcase } from '@/components/PosterShowcase';
+import { ConversionOffer } from '@/components/ConversionOffer';
 
 export default function Home() {
     // Memoized event handler to prevent unnecessary re-renders
@@ -54,7 +54,10 @@ export default function Home() {
         >
             <Navbar />
             <Hero />
+            <ConversionOffer />
             <Marquee  />
+            <CompletedProjects />
+            <Clientsreviews />
             <About />
             <div className='hidden md:block'>
                <Showcase />
@@ -62,9 +65,6 @@ export default function Home() {
             <Ourwork />
             <PosterShowcase placement="home" />
             <ActiveProjects />
-            <CompletedProjects />
-            <Clientsreviews />
-            <Modelprice />
             <Connect />
             <Footer />
         </main>

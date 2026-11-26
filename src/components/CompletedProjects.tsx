@@ -90,6 +90,7 @@ function ProjectCard({ project, index }: { project: CompletedProject; index: num
 export function CompletedProjects() {
   return (
     <section
+      id="completed-work"
       className="w-full bg-[#f1f1f1] px-5 py-12 sm:px-[3.8vw] sm:py-[3.8vw] font-Neue text-[#212121]"
       aria-labelledby="completed-projects-heading"
     >

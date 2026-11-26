@@ -33,8 +33,8 @@ type PricingTab = {
 };
 
 const tabs: PricingTab[] = [
-  { id: "mobileApps", name: "Mobile Apps" },
   { id: "websiteDevelopment", name: "Websites" },
+  { id: "mobileApps", name: "Mobile Apps" },
   { id: "desktopSoftware", name: "Desktop Software" },
   { id: "redesign", name: "Website Redesign" },
   { id: "Graphicdesign", name: "Graphic design" },
@@ -46,8 +46,8 @@ const pricingData: Record<PricingCategoryKey, PricingCategory> = {
   websiteDevelopment: {
     title: "Website Development",
     description:
-      "High-performance, responsive, and SEO-ready websites built to represent your brand professionally.",
-    note: "Perfect for serious commerce teams that need storefront, payments and fulfillment baked in.",
+      "A focused, mobile-first business website designed to turn local visitors into enquiries.",
+    note: "Our December focus: launch a clear, professional business website in 7 days.",
     plans: [
       {
         name: "Static Website (3–5 Pages)",
@@ -61,14 +61,14 @@ const pricingData: Record<PricingCategoryKey, PricingCategory> = {
         ],
       },
       {
-        name: "Business Website",
-        price: "₹8,000 – ₹15,000",
+        name: "7-Day Business Website",
+        price: "₹25,000",
         details: [
-          "Up to 8 professionally designed pages",
-          "Modern animations and smooth transitions",
-          "SEO-ready structure for better search ranking",
-          "Optimized performance and loading speed",
-          "Designed to convert visitors into leads",
+          "Up to 5 mobile-first pages",
+          "WhatsApp enquiry button and contact form",
+          "Basic SEO, speed and launch setup",
+          "One focused revision round",
+          "50% advance to start",
         ],
         popular: true,
       },
@@ -485,7 +485,7 @@ FeaturesList.displayName = "FeaturesList";
 
 const ModelpriceComponent = () => {
   const [activeTab, setActiveTab] = useState<PricingCategoryKey>(
-    "mobileApps"
+    "websiteDevelopment"
   );
   const router = useRouter();
 
